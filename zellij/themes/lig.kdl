@@ -1,0 +1,160 @@
+// Basic theme using only the 16 ANSI colors
+// Allows one to customize theme via ones terminal color settings if the
+// terminal emulator does not support truecolor (e.g. macOS Terminal.app)
+
+// Note: there is no orange in the ANSI color palette, so we use bright red instead
+themes {
+  lig {
+    fg "#9a9a9a"
+    bg "#0a0a0a"
+    // Black should match the terminal background color
+    // This ensures the top and bottom bars are transparent
+    black "#0a0a0a"
+    light_black "#3a3a3a"
+    red "#fa6a6a"
+    light_red "#fa3a3a"
+    green "#6aca9a"
+    light_green "3aca6a"
+    yellow "#faca6a"
+    light_yellow "faca3a"
+    blue "#6a9afa"
+    light_blue "#3a6afa"
+    magenta "#ca6a9a"
+    light_magenta "#fa3a9a"
+    cyan "6acaca"
+    light_cyan "#6afafa"
+    white "#9a9a9a"
+    light_white "#fafafa"
+
+    text_unselected {
+      base 7
+      background 0
+      // Other mode
+      emphasis_0 3
+      // Not clear yet...
+      emphasis_1 4
+      // NORMAL
+      emphasis_2 2
+      // LOCKED
+      emphasis_3 1
+    }
+    text_selected {
+      base 15
+      background 98 104 128
+      emphasis_0 239 159 118
+      emphasis_1 153 209 219
+      emphasis_2 166 209 137
+      emphasis_3 244 184 228
+    }
+    ribbon_selected {
+      base 0
+      background 15
+      emphasis_0 1
+      emphasis_1 3
+      emphasis_2 3
+      emphasis_3 4
+    }
+    ribbon_unselected {
+      base 8
+      background 0
+      emphasis_0 1
+      // Unselected ribbon odd-th bg
+      // Use bg
+      emphasis_1 0
+      emphasis_2 3
+      emphasis_3 4
+    }
+    table_title {
+      base 166 209 137
+      background 0
+      emphasis_0 239 159 118
+      emphasis_1 153 209 219
+      emphasis_2 166 209 137
+      emphasis_3 244 184 228
+    }
+    table_cell_selected {
+      base 198 208 245
+      background 39 39 39
+      emphasis_0 239 159 118
+      emphasis_1 153 209 219
+      emphasis_2 166 209 137
+      emphasis_3 244 184 228
+    }
+    table_cell_unselected {
+      base 198 208 245
+      background 0
+      emphasis_0 239 159 118
+      emphasis_1 153 209 219
+      emphasis_2 166 209 137
+      emphasis_3 244 184 228
+    }
+    list_selected {
+      base 15
+      background 8
+      emphasis_0 15
+      emphasis_1 3
+      emphasis_2 4
+      emphasis_3 2
+    }
+    list_unselected {
+      base 7
+      background 0
+      emphasis_0 7
+      emphasis_1 11
+      emphasis_2 12
+      emphasis_3 10
+    }
+    frame_selected {
+      base 15
+      background 0
+      emphasis_0 3
+      emphasis_1 4
+      emphasis_2 2
+      emphasis_3 1
+    }
+    frame_unselected {
+      base 8
+      background 0
+      emphasis_0 239 159 118
+      emphasis_1 153 209 219
+      emphasis_2 244 184 228
+      emphasis_3 0
+    }
+    frame_highlight {
+      base 7
+      background 0
+      emphasis_0 244 184 228
+      emphasis_1 239 159 118
+      emphasis_2 239 159 118
+      emphasis_3 239 159 118
+    }
+    exit_code_success {
+      base 2
+      background 0
+      emphasis_0 153 209 219
+      emphasis_1 41 44 60
+      emphasis_2 244 184 228
+      emphasis_3 140 170 238
+    }
+    exit_code_error {
+      base 1
+      background 0
+      emphasis_0 229 200 144
+      emphasis_1 0
+      emphasis_2 0
+      emphasis_3 0
+    }
+    multiplayer_user_colors {
+      player_1 1
+      player_2 2
+      player_3 3
+      player_4 4
+      player_5 5
+      player_6 6
+      player_7 0
+      player_8 0
+      player_9 0
+      player_10 0
+    }
+  }
+}

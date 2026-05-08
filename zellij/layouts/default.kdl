@@ -1,0 +1,39 @@
+layout {
+  default_tab_template {
+    children
+    pane size=1 borderless=true {
+      plugin location="file:~/.config/zellij/plugins/zjstatus.wasm" {
+        format_right   "#[fg=0,bg=15,bold] {session} "
+        format_left "{mode} {tabs}"
+        format_space  ""
+
+        border_enabled  "false"
+
+        hide_frame_for_single_pane "falsr"
+
+        mode_normal  "#[bg=15] "
+        mode_locked  "#[bg=8] "
+        mode_tmux  "#[bg=2] "
+        // mode_resize        "#[bg=#89B4FA] {name} "
+        // mode_pane          "#[bg=#89B4FA] {name} "
+        // mode_tab           "#[bg=#89B4FA] {name} "
+        // mode_scroll        "#[bg=#89B4FA] {name} "
+        // mode_enter_search  "#[bg=#89B4FA] {name} "
+        // mode_search        "#[bg=#89B4FA] {name} "
+        // mode_rename_tab    "#[bg=#89B4FA] {name} "
+        // mode_rename_pane   "#[bg=#89B4FA] {name} "
+        // mode_session       "#[bg=#89B4FA] {name} "
+        // mode_move          "#[bg=#89B4FA] {name} "
+        // mode_prompt        "#[bg=#89B4FA] {name} "
+        // mode_tmux          "#[bg=#ffc387] {name} "
+
+        mode_default_to_mode "tmux"
+
+        tab_normal   "#[fg=7] {name} "
+        tab_active   "#[fg=0,bg=15] {name} "
+        tab_active_fullscreen   "#[fg=0,bg=15,italic] > {name} < "
+        
+      }
+    }
+  }
+}
