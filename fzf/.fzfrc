@@ -1,0 +1,13 @@
+--preview "bat --color=always --style=plain {}" 
+--preview-window="right,60%,border-left,+{2}+3/3" 
+--color=fg:-1,fg+:#fafafa,bg:-1,bg+:#262626 
+--color=hl:#6aca9a,hl+:#3aca6a,info:#6a6a6a,marker:#6a9afa 
+--color=prompt:#fafafa,spinner:#525252,pointer:#fafafa,header:#fafafa
+--color=border:#525252,preview-label:#6afaca,label:#d4d4d4,query:#fafafa
+--border="sharp" --border-label-pos="4" 
+--marker="*" --pointer="▌" --separator="─" --scrollbar="│" 
+--layout="reverse" 
+--info="right" 
+--height=40% 
+--bind="alt-p:toggle-preview" 
+--multi
