@@ -1,5 +1,5 @@
 # Color Theme
-theme = oq_dark
+theme = lig_dark
 
 term = xterm-256color
 
