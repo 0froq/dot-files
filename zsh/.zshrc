@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 # File Name: .zshrc
-# Last Modified: 2026-05-08 14:30:11
-# Line Count: 537
+# Last Modified: 2026-05-10 16:57:42
+# Line Count: 539
 #
 # Main Zsh Configuration
 
@@ -522,6 +522,7 @@ alias python='/opt/homebrew/bin/python3'
 alias nvim12="$HOME/bin/nvim0.12/bin/nvim"
 alias vi='nvim'
 alias zj='zellij'
+alias pi='omp'
 
 # Knowledge management
 alias corpus="$CORPUS_DIR/corpus.zsh"
@@ -536,3 +537,11 @@ alias corpus="$CORPUS_DIR/corpus.zsh"
 # End of ~/.zshrc
 
 
+
+# pnpm
+export PNPM_HOME="/Users/oQ/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
