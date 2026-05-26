@@ -40,11 +40,11 @@ themes {
     }
     text_selected {
       base 15
-      background 98 104 128
-      emphasis_0 239 159 118
-      emphasis_1 153 209 219
-      emphasis_2 166 209 137
-      emphasis_3 244 184 228
+      background 8
+      emphasis_0 8
+      emphasis_1 8
+      emphasis_2 8
+      emphasis_3 8
     }
     ribbon_selected {
       base 0

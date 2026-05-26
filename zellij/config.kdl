@@ -38,10 +38,6 @@ keybinds clear-defaults=true {
     // bind "Ctrl [" { SwitchToMode "scroll"; }
     bind "Ctrl [" { EditScrollback { ansi true; }; }
     bind "Ctrl g" { SwitchToMode "locked"; }
-    bind "Ctrl h" { MoveFocusOrTab "left"; }
-    bind "Ctrl j" { MoveFocus "down"; }
-    bind "Ctrl k" { MoveFocus "up"; }
-    bind "Ctrl l" { MoveFocusOrTab "right"; }
     bind "Ctrl Shift h" { MovePane "left"; }
     bind "Ctrl Shift j" { MovePane "down"; }
     bind "Ctrl Shift k" { MovePane "up"; }
@@ -52,6 +48,10 @@ keybinds clear-defaults=true {
 
   shared_except "locked" {
     bind "Ctrl q" { Detach; }
+    bind "Ctrl h" { MoveFocusOrTab "left"; }
+    bind "Ctrl j" { MoveFocus "down"; }
+    bind "Ctrl k" { MoveFocus "up"; }
+    bind "Ctrl l" { MoveFocusOrTab "right"; }
   }
   
   shared_except "tmux" "scroll" "search" {
@@ -197,7 +197,7 @@ keybinds clear-defaults=true {
   //   bind "w" { SearchToggleOption "Wrap"; }
   // }
   shared_except "locked" "session" {
-    bind "Ctrl o" { SwitchToMode "session"; }
+    bind "Ctrl s" { SwitchToMode "session"; }
   }
   session {
     // bind "a" {
@@ -214,7 +214,7 @@ keybinds clear-defaults=true {
     //   }
     //   SwitchToMode "normal"
     // }
-    bind "Ctrl o" { SwitchToMode "normal"; }
+    bind "Ctrl s" { SwitchToMode "normal"; }
     bind "p" {
       LaunchOrFocusPlugin "plugin-manager" {
         floating true
