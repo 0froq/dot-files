@@ -1,0 +1,54 @@
+lastChangelogVersion: 15.1.2
+modelRoles: 
+  default: opencode-go/mimo-v2.5-pro:medium
+  smol: openai-codex/gpt-5.4-nano:low
+  plan: openai-codex/gpt-5.5:medium
+  commit: opencode-go/deepseek-v4-flash:low
+  designer: opencode-go/kimi-k2.6:medium
+  slow: openai-codex/gpt-5.5:medium
+  vision: opencode-go/kimi-k2.6:low
+  task: opencode-go/kimi-k2.6:low
+disabledExtensions: 
+  []
+theme: 
+  dark: lig-dark
+  light: lig-dark
+browser: 
+  headless: true
+symbolPreset: ascii
+colorBlindMode: false
+statusLine: 
+  preset: compact
+  separator: none
+  sessionAccent: false
+terminal: 
+  showImages: true
+display: 
+  showTokenUsage: true
+autoResume: true
+steeringMode: one-at-a-time
+interruptMode: immediate
+stt: 
+  enabled: true
+compaction: 
+  handoffSaveToDisk: true
+memory: 
+  backend: local
+readLineNumbers: false
+read: 
+  summarize: 
+    prose: false
+  toolResultPreview: true
+lsp: 
+  formatOnWrite: true
+renderMermaid: 
+  enabled: true
+calc: 
+  enabled: true
+inspect_image: 
+  enabled: true
+github: 
+  enabled: true
+todo: 
+  eager: true
+  reminders: false
