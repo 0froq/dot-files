@@ -1,0 +1,14 @@
+{
+  "lastChangelogVersion": "0.74.0",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "mimo-v2.5-pro",
+  "defaultThinkingLevel": "medium",
+  "terminal": {
+    "imageWidthCells": 80,
+    "showTerminalProgress": true
+  },
+  "editorPaddingX": 1,
+  "quietStartup": true,
+  "doubleEscapeAction": "tree",
+  "theme": "dark"
+}
