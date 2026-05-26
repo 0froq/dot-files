@@ -4,9 +4,10 @@ theme = lig_dark
 term = xterm-256color
 
 # Font
-font-family = "LXGW Bright Code TC"
-font-style = Light
-font-style-bold = Medium
+# font-family = "LXGW Bright Code TC"
+font-family = "Maple Mono NF CN"
+font-style = ExtraLight
+font-style-bold = ExtraBold
 font-synthetic-style = false
 
 font-size = 24
@@ -33,6 +34,9 @@ confirm-close-surface = false
 # Key
 macos-option-as-alt = true
 keybind = global:cmd+;=toggle_quick_terminal
+
+keybind = alt+backspace=text:\x1b\x7f
+keybind = shift+enter=text:\n
 
 notify-on-command-finish-after = 5s
 
