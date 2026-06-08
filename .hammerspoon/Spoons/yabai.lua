@@ -15,7 +15,7 @@ end
 
 -- Float and center window
 hs.hotkey.bind(sAlt, 'return', function()
-  sh('yabai -m window --toggle float --grid 16:16:1:1:14:14 --sub-layer below')
+  sh('yabai -m window --toggle float --grid 100:8:1:2:6:96 --sub-layer below')
 end)
 
 -- Balance spaces

@@ -1,13 +1,13 @@
-local settings = require("settings")
-local colors = require("colors")
+local settings = require('settings')
+local colors = require('colors')
 
 -- Equivalent to the --default domain
 sbar.default({
-  updates = "when_shown",
+  updates = 'when_shown',
   icon = {
     font = {
       family = settings.font.text,
-      style = settings.font.style_map["Bold"],
+      style = settings.font.style_map['Bold'],
       size = 16.0,
     },
     color = colors.white,
@@ -18,7 +18,7 @@ sbar.default({
   label = {
     font = {
       family = settings.font.text,
-      style = settings.font.style_map["Semibold"],
+      style = settings.font.style_map['Semibold'],
       size = 13.0,
     },
     color = colors.white,
