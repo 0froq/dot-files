@@ -16,3 +16,12 @@ uv/
 **/__pycache__/
 karabiner
 
+# pi coding agent
+pi/agent/auth.json
+pi/agent/trust.json
+pi/agent/sessions/
+pi/sessions/
+
+# opencode logs
+opencode/logs/
+
