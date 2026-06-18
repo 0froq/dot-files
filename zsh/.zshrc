@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 # File Name: .zshrc
-# Last Modified: 2026-05-10 16:57:42
-# Line Count: 539
+# Last Modified: 2026-06-10 22:27:07
+# Line Count: 552
 #
 # Main Zsh Configuration
 
@@ -52,6 +52,9 @@ export FZF_ALT_C_OPTS="
   --preview 'tree -C {}'
   "
 
+export PI_CODING_AGENT_DIR="~/.config/pi/agent"
+export PI_CACHE_RETENTION="long"
+
 # PATH modifications (order matters!)
 PATH="$HOME/bin:$PATH"
 PATH="$HOME/.cargo/bin:$PATH"
@@ -94,6 +97,8 @@ fi
 
 # Initialize modules from ~/.zimrc
 source "${ZIM_HOME}/init.zsh"
+
+unsetopt autocd
 
 # =============================================================================
 # 3. HISTORY CONFIGURATION
@@ -522,7 +527,7 @@ alias python='/opt/homebrew/bin/python3'
 alias nvim12="$HOME/bin/nvim0.12/bin/nvim"
 alias vi='nvim'
 alias zj='zellij'
-alias pi='omp'
+# alias pi='omp'
 
 # Knowledge management
 alias corpus="$CORPUS_DIR/corpus.zsh"
