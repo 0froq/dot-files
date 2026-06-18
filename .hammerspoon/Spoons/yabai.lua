@@ -18,6 +18,14 @@ hs.hotkey.bind(sAlt, 'return', function()
   sh('yabai -m window --toggle float --grid 100:8:1:2:6:96 --sub-layer below')
 end)
 
+-- PIP current window
+hs.hotkey.bind(sAlt, 'p', function()
+  sh('yabai -m window --grid 100:100:85:50:90:90')
+end)
+hs.hotkey.bind(sAlt, 't', function()
+  sh('yabai -m window --toggle sticky')
+end)
+
 -- Balance spaces
 hs.hotkey.bind(sAlt, 'e', function() sh('yabai -m space --balance') end)
 
