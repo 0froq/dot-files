@@ -1,4 +1,4 @@
-lastChangelogVersion: 15.1.2
+lastChangelogVersion: 15.3.2
 modelRoles: 
   default: opencode-go/mimo-v2.5-pro:medium
   smol: openai-codex/gpt-5.4-nano:low
